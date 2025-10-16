@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agentic AI Career Coach — Metadata Demo</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="container header">
+    <img src="./assets/logo.svg" alt="logo" class="logo" />
+    <h1>Internship & Job Search Optimization — Agentic AI (Demo)</h1>
+    <p class="subtitle">Student perspective • Metadata only • No external backends</p>
+  </header>
+
+  <main class="container grid">
+    <section class="card">
+      <h2>1) Paste / Upload Resume</h2>
+      <textarea id="resumeInput" placeholder="Paste your resume text here..."></textarea>
+      <div class="row">
+        <input type="file" id="resumeFile" accept=".txt,.pdf" />
+        <button id="uploadBtn" class="btn btn-secondary">Use Uploaded File</button>
+      </div>
+      <div class="row">
+        <label><input type="checkbox" id="includeAcademics" checked /> Use academic progress in matching</label>
+        <label><input type="checkbox" id="includePreferences" checked /> Use career preferences</label>
+      </div>
+      <button id="analyzeBtn" class="btn">Analyze Resume</button>
+      <ul id="insightsList" class="insights list" style="list-style:disc;padding-left:18px"></ul>
+      <h3 style="margin:10px 0 6px">Eligible Roles (CGPA & Year)</h3>
+      <div id="eligibilityList" class="list"></div>
+    </section>
+
+    <section class="card">
+      <h2>2) Matched Roles</h2>
+      <div class="filters">
+        <input id="searchBox" class="input" placeholder="Search roles, skills, company or try: software developer" />
+        <select id="locationFilter" class="input">
+          <option value="">All Locations</option>
+        </select>
+        <select id="typeFilter" class="input">
+          <option value="">All Types</option>
+          <option>Internship</option>
+          <option>Full-time</option>
+          <option>Part-time</option>
+          <option>Research</option>
+        </select>
+        <label class="row" style="gap:8px"><input type="checkbox" id="eligibleOnly"/> Eligible only</label>
+        <label class="row" style="gap:8px">Min CGPA <input type="range" id="minCgpa" min="0" max="10" step="0.1" value="0" style="width:160px"/><span id="minCgpaVal" class="badge">0.0</span></label>
+      </div>
+      <button id="resetFilters" class="btn btn-secondary" style="margin-bottom:8px">Reset Filters</button>
+      <div id="matches" class="list"></div>
+    </section>
+
+    <section class="card">
+      <h2>3) Application Coach</h2>
+      <div class="coach">
+        <label>Target Role
+          <input id="coachTarget" class="input" placeholder="e.g., Data Science Intern at Quantis" />
+        </label>
+        <label>Focus Area
+          <select id="coachFocus" class="input">
+            <option value="cv">CV/Resume Tips</option>
+            <option value="cover">Cover Letter</option>
+            <option value="portfolio">Portfolio/GitHub</option>
+            <option value="ats">ATS Optimization</option>
+            <option value="network">Networking Message</option>
+            <option value="interview">Interview Prep</option>
+          </select>
+        </label>
+        <button id="coachBtn" class="btn">Generate Guidance</button>
+      </div>
+      <pre id="coachOutput" class="code"></pre>
+      <button id="downloadReport" class="btn btn-secondary">Download Coach Report (JSON)</button>
+    </section>
+
+    <section class="card">
+      <h2>4) Interview Prep (Auto)</h2>
+      <div id="interviewList" class="list"></div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© 2025 Agentic Career Coach (Demo). No external services used.</p>
+  </footer>
+
+  <!-- PDF.js for client-side PDF text extraction -->
+  <script src="https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+  <script>
+    if(window["pdfjsLib"]){
+      pdfjsLib.GlobalWorkerOptions.workerSrc = "https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.worker.min.js";
+    }
+  </script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+{
+  "Programming": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "C++",
+    "Java",
+    "SQL",
+    "HTML",
+    "CSS",
+    "Kotlin",
+    "C"
+  ],
+  "Data": [
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "Matplotlib",
+    "Statistics",
+    "Power BI",
+    "Excel"
+  ],
+  "Web": [
+    "React",
+    "Node.js",
+    "REST",
+    "GraphQL",
+    "HTML",
+    "CSS",
+    "Git",
+    "Docker"
+  ],
+  "ML": [
+    "PyTorch",
+    "TensorFlow",
+    "NLP",
+    "Transformers",
+    "Data Pipelines",
+    "ML Ops"
+  ],
+  "Soft": [
+    "Communication",
+    "Leadership",
+    "Teamwork",
+    "Problem Solving"
+  ]
+}

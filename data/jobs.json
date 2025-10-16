@@ -1,0 +1,276 @@
+[
+  {
+    "id": "J-001",
+    "title": "Data Science Intern",
+    "company": "Quantis Analytics",
+    "location": "Remote",
+    "type": "Internship",
+    "track": [
+      "Data Science",
+      "AI"
+    ],
+    "skills": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "SQL",
+      "Statistics"
+    ],
+    "minYear": 2,
+    "minCGPA": 7.0,
+    "questions": [
+      "Explain bias-variance tradeoff with an example.",
+      "How would you evaluate a classification model beyond accuracy?",
+      "Walk me through a recent project\u2014goal, approach, results."
+    ]
+  },
+  {
+    "id": "J-002",
+    "title": "Full-Stack Developer (Junior)",
+    "company": "Nebula Web",
+    "location": "Bengaluru",
+    "type": "Full-time",
+    "track": [
+      "Web",
+      "Product"
+    ],
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "REST",
+      "Git"
+    ],
+    "minYear": 0,
+    "minCGPA": 6.5,
+    "questions": [
+      "What is the difference between REST and GraphQL?",
+      "How do you optimize React re-renders?",
+      "Describe a debugging process you followed end-to-end."
+    ]
+  },
+  {
+    "id": "J-003",
+    "title": "Machine Learning Engineer Intern",
+    "company": "DeepForge Labs",
+    "location": "Hyderabad",
+    "type": "Internship",
+    "track": [
+      "AI",
+      "ML Engineering"
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "Data Pipelines",
+      "ML Ops"
+    ],
+    "minYear": 3,
+    "minCGPA": 7.5,
+    "questions": [
+      "When would you choose CNNs over Transformers?",
+      "How do you detect and handle data drift in production?",
+      "Explain your approach to building a reproducible ML pipeline."
+    ]
+  },
+  {
+    "id": "J-004",
+    "title": "Business Analyst Intern",
+    "company": "InsightBridge",
+    "location": "Mumbai",
+    "type": "Internship",
+    "track": [
+      "Analytics",
+      "Strategy"
+    ],
+    "skills": [
+      "Excel",
+      "SQL",
+      "Power BI",
+      "Communication",
+      "A/B Testing"
+    ],
+    "minYear": 2,
+    "minCGPA": 7.0,
+    "questions": [
+      "How would you structure an A/B test for a new feature?",
+      "What are the limitations of using averages in decision-making?",
+      "Tell me about a time you influenced stakeholders with data."
+    ]
+  },
+  {
+    "id": "J-005",
+    "title": "Research Intern (NLP)",
+    "company": "LangWorks Lab",
+    "location": "Remote",
+    "type": "Research",
+    "track": [
+      "AI",
+      "NLP",
+      "Research"
+    ],
+    "skills": [
+      "Python",
+      "NLP",
+      "Transformers",
+      "Hugging Face",
+      "Experiment Design"
+    ],
+    "minYear": 3,
+    "minCGPA": 8.0,
+    "questions": [
+      "Explain tokenization strategies and their trade-offs.",
+      "How do you design a fair baseline for a new NLP task?",
+      "Walk through error analysis for a sequence labeling model."
+    ]
+  },
+  {
+    "id": "J-006",
+    "title": "Software Developer Intern",
+    "company": "Skyline Systems",
+    "location": "Bengaluru",
+    "type": "Internship",
+    "track": [
+      "Web",
+      "Product"
+    ],
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "Git"
+    ],
+    "minYear": 2,
+    "minCGPA": 7.0,
+    "questions": [
+      "Explain event loop and microtasks in JavaScript.",
+      "How do you design a RESTful API for a todo app?",
+      "Walk through how you would debug a production-only bug."
+    ]
+  },
+  {
+    "id": "J-007",
+    "title": "Backend Developer Intern",
+    "company": "HexaCloud",
+    "location": "Bengaluru",
+    "type": "Internship",
+    "track": [
+      "Web",
+      "Product"
+    ],
+    "skills": [
+      "Node.js",
+      "REST",
+      "SQL",
+      "Git",
+      "Docker"
+    ],
+    "minYear": 2,
+    "minCGPA": 7.5,
+    "questions": [
+      "Explain connection pooling and why it matters.",
+      "How would you design authentication for an API?",
+      "What is idempotency in REST?"
+    ]
+  },
+  {
+    "id": "J-008",
+    "title": "Data Analyst Intern",
+    "company": "Insightify",
+    "location": "Hyderabad",
+    "type": "Internship",
+    "track": [
+      "Analytics"
+    ],
+    "skills": [
+      "Excel",
+      "SQL",
+      "Power BI",
+      "Statistics",
+      "Communication"
+    ],
+    "minYear": 2,
+    "minCGPA": 6.8,
+    "questions": [
+      "When would you use median over mean?",
+      "How do you find outliers?",
+      "Design a KPI dashboard for marketing."
+    ]
+  },
+  {
+    "id": "J-009",
+    "title": "Android Developer Intern",
+    "company": "AppNest",
+    "location": "Pune",
+    "type": "Internship",
+    "track": [
+      "Mobile"
+    ],
+    "skills": [
+      "Java",
+      "Kotlin",
+      "Android",
+      "Git"
+    ],
+    "minYear": 2,
+    "minCGPA": 7.0,
+    "questions": [
+      "Explain Activity vs Fragment lifecycle.",
+      "How to optimize RecyclerView performance?",
+      "What is WorkManager used for?"
+    ]
+  },
+  {
+    "id": "J-010",
+    "title": "Software Engineer Intern (Java)",
+    "company": "OrbitSoft",
+    "location": "Bengaluru",
+    "type": "Internship",
+    "track": [
+      "Web",
+      "Product"
+    ],
+    "skills": [
+      "Java",
+      "SQL",
+      "Git",
+      "REST"
+    ],
+    "minYear": 2,
+    "minCGPA": 8.0,
+    "questions": [
+      "Explain JVM memory model.",
+      "What is transaction isolation level?",
+      "How do you profile a slow API?"
+    ]
+  },
+  {
+    "id": "J-011",
+    "title": "Data Science Fellow",
+    "company": "AlgoBridge",
+    "location": "Remote",
+    "type": "Internship",
+    "track": [
+      "Data Science",
+      "AI"
+    ],
+    "skills": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Statistics"
+    ],
+    "minYear": 3,
+    "minCGPA": 7.2,
+    "questions": [
+      "Feature selection vs extraction?",
+      "How do you handle class imbalance?",
+      "Explain cross-validation leakage."
+    ]
+  }
+]
